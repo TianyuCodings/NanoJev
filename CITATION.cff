@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use NanoJev, please cite it as below."
+type: software
+title: "NanoJev: A Nano Parallel Decision Model"
+abstract: "A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline."
+authors:
+  - family-names: Chen
+    given-names: Tianyu
+    orcid: "https://orcid.org/0009-0009-2219-0099"
+repository-code: "https://github.com/TianyuCodings/NanoJev"
+url: "https://github.com/TianyuCodings/NanoJev"
+license: MIT
+date-released: "2026-09-17"
+keywords:
+  - decision model
+  - parallel decisions
+  - reinforcement learning
