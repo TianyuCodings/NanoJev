@@ -153,3 +153,17 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory web
 - [ ] 面向更多长程任务的 RLCD 后训练。
 - [ ] 共享前缀推理与更大的候选批次。
 - [ ] 更多射击场景与结构化输入支持。
+
+## 引用
+
+如果 NanoJev 对你的研究有帮助，欢迎引用。仓库页面右侧的 **Cite this repository** 按钮（来自 [`CITATION.cff`](CITATION.cff)）给出的是同一条目。
+
+```bibtex
+@misc{chen2026nanojev,
+  author       = {Chen, Tianyu},
+  title        = {NanoJev: A Nano Parallel Decision Model},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/TianyuCodings/NanoJev}
+}
+```

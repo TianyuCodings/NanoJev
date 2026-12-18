@@ -153,3 +153,17 @@ Open **http://127.0.0.1:8080/dev/?autoplay=1** for ViZDoom Basic or **http://127
 - [ ] RLCD post-training for broader long-horizon tasks.
 - [ ] Shared-prefix inference and larger candidate batches.
 - [ ] Broader shooting scenarios and structured input support.
+
+## Citation
+
+If you use NanoJev in your research, please cite it. The **Cite this repository** button on the repository page (from [`CITATION.cff`](CITATION.cff)) gives the same entry.
+
+```bibtex
+@misc{chen2026nanojev,
+  author       = {Chen, Tianyu},
+  title        = {NanoJev: A Nano Parallel Decision Model},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/TianyuCodings/NanoJev}
+}
+```
