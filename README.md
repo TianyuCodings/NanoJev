@@ -161,7 +161,7 @@ If you use NanoJev in your research, please cite it. The **Cite this repository*
 ```bibtex
 @misc{chen2026nanojev,
   author       = {Chen, Tianyu},
-  title        = {NanoJev: A Nano Parallel Decision Model},
+  title        = {NanoJev: A Nano Replica of Jev},
   year         = {2026},
   howpublished = {GitHub repository},
   url          = {https://github.com/TianyuCodings/NanoJev}

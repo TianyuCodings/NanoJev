@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use NanoJev, please cite it as below."
 type: software
-title: "NanoJev: A Nano Parallel Decision Model"
+title: "NanoJev: A Nano Replica of Jev"
 abstract: "A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline."
 authors:
   - family-names: Chen
